@@ -69,10 +69,10 @@ export default function Home() {
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 1, ease: [0.21, 0.47, 0.32, 0.98] }}
             >
-              <h1 className="text-6xl md:text-8xl lg:text-9xl font-bold tracking-tighter leading-[0.9] mb-6">
-                Pro design. <br />
+              <h1 className="text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-bold tracking-tighter leading-[0.9] mb-6">
+                World-class web. <br />
                 <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">
-                  Human touch.
+                  Elite IT solutions.
                 </span>
               </h1>
             </motion.div>
@@ -83,8 +83,7 @@ export default function Home() {
               transition={{ duration: 1, delay: 0.2, ease: "easeOut" }}
               className="text-xl md:text-3xl text-white/60 font-medium tracking-tight max-w-3xl mx-auto mb-10"
             >
-              We engineer digital experiences that feel inevitable. 
-              Bespoke architecture, uncompromising performance.
+              We are Digital Crafters. From stunning websites to comprehensive IT infrastructure, we engineer everything you need to become the best in the world.
             </motion.p>
 
             <motion.div
